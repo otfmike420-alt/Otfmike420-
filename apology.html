@@ -1,0 +1,928 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Precious Jewel 💎</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;500&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        :root {
+            --black: #0a0a0a;
+            --dark-gray: #1a1a1a;
+            --pink: #ff69b4;
+            --light-pink: #ffb6c1;
+            --purple: #9370db;
+            --white: #ffffff;
+            --silver: #c0c0c0;
+            --sparkle: #ffffff;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, var(--black) 0%, var(--dark-gray) 100%);
+            color: var(--white);
+            line-height: 1.7;
+            overflow-x: hidden;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+            position: relative;
+            cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'%3E%3Cpath fill='%23ff69b4' d='M16 3c-2 0-4 1-4 3 0 2 2 4 4 4s4-2 4-4c0-2-2-3-4-3zm0-3c4 0 7 3 7 7 0 4-3 7-7 7s-7-3-7-7c0-4 3-7 7-7z'/%3E%3C/svg%3E"), auto;
+        }
+        
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(circle at 20% 80%, rgba(255, 105, 180, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(147, 112, 219, 0.1) 0%, transparent 50%);
+            z-index: -1;
+        }
+        
+        .container {
+            max-width: 800px;
+            width: 100%;
+            padding: 20px;
+            position: relative;
+            z-index: 1;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+            padding: 40px 20px;
+            border-radius: 20px;
+            background: rgba(26, 26, 26, 0.8);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            position: relative;
+            overflow: hidden;
+            animation: glow 3s ease-in-out infinite alternate;
+        }
+        
+        @keyframes glow {
+            from { box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5); }
+            to { box-shadow: 0 10px 40px rgba(255, 105, 180, 0.3); }
+        }
+        
+        header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(90deg, var(--pink), var(--purple));
+        }
+        
+        h1 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 3.5rem;
+            color: var(--light-pink);
+            margin-bottom: 15px;
+            text-shadow: 0 0 10px rgba(255, 182, 193, 0.5);
+            animation: bounce 2s infinite;
+        }
+        
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        .subtitle {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            color: var(--silver);
+            margin-bottom: 10px;
+        }
+        
+        h2 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2.5rem;
+            color: var(--light-pink);
+            margin: 40px 0 25px;
+            text-align: center;
+            position: relative;
+        }
+        
+        h2::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, var(--pink), transparent);
+        }
+        
+        .heart {
+            color: var(--pink);
+            animation: heartbeat 1.5s ease-in-out infinite;
+            display: inline-block;
+            cursor: pointer;
+        }
+        
+        @keyframes heartbeat {
+            0% { transform: scale(1); }
+            5% { transform: scale(1.1); }
+            10% { transform: scale(1); }
+            15% { transform: scale(1.2); }
+            50% { transform: scale(1); }
+            100% { transform: scale(1); }
+        }
+        
+        .apology-section {
+            background: rgba(26, 26, 26, 0.8);
+            border-radius: 20px;
+            padding: 35px 30px;
+            margin-bottom: 35px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            position: relative;
+            overflow: hidden;
+            transition: transform 0.3s ease;
+        }
+        
+        .apology-section:hover {
+            transform: translateY(-5px);
+        }
+        
+        .apology-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 5px;
+            height: 100%;
+            background: linear-gradient(to bottom, var(--pink), var(--purple));
+        }
+        
+        .message {
+            font-size: 1.2rem;
+            line-height: 1.8;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+        
+        .message p {
+            margin-bottom: 20px;
+            position: relative;
+            padding-left: 25px;
+            transition: all 0.3s ease;
+        }
+        
+        .message p:hover {
+            transform: translateX(10px);
+            color: var(--light-pink);
+        }
+        
+        .message p::before {
+            content: '❀';
+            position: absolute;
+            left: 0;
+            top: 0;
+            color: var(--pink);
+            font-size: 0.9rem;
+        }
+        
+        .highlight {
+            color: var(--light-pink);
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+        
+        .highlight:hover {
+            text-shadow: 0 0 10px var(--light-pink);
+        }
+        
+        .qualities-section {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin-bottom: 35px;
+        }
+        
+        .quality-card {
+            background: rgba(30, 30, 30, 0.9);
+            border-radius: 15px;
+            padding: 25px 20px;
+            text-align: center;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            cursor: pointer;
+        }
+        
+        .quality-card:hover {
+            transform: translateY(-10px) scale(1.05);
+            box-shadow: 0 15px 35px rgba(255, 105, 180, 0.3);
+        }
+        
+        .quality-icon {
+            font-size: 3rem;
+            margin-bottom: 15px;
+            color: var(--pink);
+            transition: transform 0.5s ease;
+        }
+        
+        .quality-card:hover .quality-icon {
+            transform: scale(1.3) rotate(15deg);
+        }
+        
+        .quality-title {
+            font-weight: 600;
+            margin-bottom: 12px;
+            color: var(--light-pink);
+            font-size: 1.3rem;
+        }
+        
+        .quality-card p {
+            color: #b0b0b0;
+            font-size: 1rem;
+            line-height: 1.6;
+        }
+        
+        .final-message {
+            text-align: center;
+            background: rgba(26, 26, 26, 0.8);
+            border-radius: 20px;
+            padding: 40px 30px;
+            margin-bottom: 35px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .final-message::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(circle at 30% 70%, rgba(255, 105, 180, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 70% 30%, rgba(147, 112, 219, 0.1) 0%, transparent 50%);
+            z-index: 0;
+        }
+        
+        .final-message h2, .final-message .message, .final-message .signature {
+            position: relative;
+            z-index: 1;
+        }
+        
+        .signature {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2.5rem;
+            color: var(--light-pink);
+            margin-top: 25px;
+            text-shadow: 0 0 10px rgba(255, 182, 193, 0.5);
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 20px;
+            color: #888;
+            font-size: 0.9rem;
+            padding: 15px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            width: 100%;
+            max-width: 800px;
+        }
+        
+        .floating-elements {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: -1;
+        }
+        
+        .floating-element {
+            position: absolute;
+            color: rgba(255, 105, 180, 0.3);
+            font-size: 24px;
+            animation: floatElement 15s infinite linear;
+            opacity: 0;
+        }
+        
+        @keyframes floatElement {
+            0% {
+                transform: translateY(100vh) rotate(0deg);
+                opacity: 0;
+            }
+            10% {
+                opacity: 1;
+            }
+            90% {
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(-100px) rotate(360deg);
+                opacity: 0;
+            }
+        }
+        
+        .love-meter {
+            width: 100%;
+            height: 10px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 5px;
+            margin: 20px 0;
+            overflow: hidden;
+        }
+        
+        .love-fill {
+            height: 100%;
+            background: linear-gradient(90deg, var(--pink), var(--purple));
+            border-radius: 5px;
+            width: 0%;
+            transition: width 2s ease;
+        }
+        
+        .music-controls {
+            position: fixed;
+            bottom: 20px;
+            left: 20px;
+            display: flex;
+            gap: 10px;
+            z-index: 100;
+        }
+        
+        .music-btn {
+            background: rgba(30, 30, 30, 0.9);
+            border: none;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            color: var(--light-pink);
+            font-size: 1.5rem;
+            cursor: pointer;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .music-btn:hover {
+            transform: scale(1.1);
+            box-shadow: 0 8px 20px rgba(255, 105, 180, 0.3);
+        }
+        
+        .interactive-btn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: rgba(30, 30, 30, 0.9);
+            padding: 12px 18px;
+            border-radius: 20px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            font-size: 0.9rem;
+            z-index: 100;
+            animation: pulse 2s infinite;
+            cursor: pointer;
+            border: 1px solid rgba(255, 105, 180, 0.3);
+            color: var(--light-pink);
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+        
+        .sparkle {
+            position: absolute;
+            width: 6px;
+            height: 6px;
+            background: var(--sparkle);
+            border-radius: 50%;
+            pointer-events: none;
+            opacity: 0;
+        }
+        
+        .firework {
+            position: fixed;
+            pointer-events: none;
+            z-index: 1000;
+        }
+        
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 2.8rem;
+            }
+            
+            h2 {
+                font-size: 2.2rem;
+            }
+            
+            .message {
+                font-size: 1.1rem;
+            }
+            
+            .quality-card {
+                padding: 20px 15px;
+            }
+            
+            .apology-section, .final-message {
+                padding: 30px 25px;
+            }
+            
+            .music-controls {
+                bottom: 10px;
+                left: 10px;
+            }
+            
+            .interactive-btn {
+                bottom: 10px;
+                right: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="floating-elements" id="elements-container"></div>
+    
+    <div class="container">
+        <header>
+            <h1>For My Precious Jewel 💎</h1>
+            <p class="subtitle">You Mean Everything to Me</p>
+            <div class="love-meter">
+                <div class="love-fill" id="loveFill"></div>
+            </div>
+            <p id="loveText">My love for you is infinite</p>
+        </header>
+        
+        <section class="apology-section">
+            <h2>My Sincere Apology <span class="heart">❤️</span></h2>
+            <div class="message">
+                <p>My dearest Jewel,</p>
+                <p>I am writing this with a heavy heart, filled with regret for what I said. My words were thoughtless and hurtful, and I am truly sorry for the pain I caused you. You deserve nothing but kindness, respect, and love.</p>
+                <p>I want you to know how much you mean to me. You are the most important person in my life, and seeing you hurt because of my actions breaks my heart. I never want to be the reason for your sadness.</p>
+                <p>Please know that I am deeply sorry, and I regret my words more than you can imagine. You are my everything, and I would do anything to take back what I said.</p>
+            </div>
+        </section>
+        
+        <section class="apology-section">
+            <h2>Why You're So Special ✨</h2>
+            <div class="qualities-section">
+                <div class="quality-card" data-quality="scent">
+                    <div class="quality-icon">🌸</div>
+                    <div class="quality-title">Your Scent</div>
+                    <p>The way you smell is uniquely comforting and intoxicating. It's my favorite fragrance in the world.</p>
+                </div>
+                
+                <div class="quality-card" data-quality="eyes">
+                    <div class="quality-icon">👁️</div>
+                    <div class="quality-title">Your Eyes</div>
+                    <p>When I look into your eyes, I see my entire world. They sparkle with kindness and depth.</p>
+                </div>
+                
+                <div class="quality-card" data-quality="smile">
+                    <div class="quality-icon">😊</div>
+                    <div class="quality-title">Your Smile</div>
+                    <p>Your smile lights up any room and makes my heart skip a beat. It's my favorite sight.</p>
+                </div>
+                
+                <div class="quality-card" data-quality="laugh">
+                    <div class="quality-icon">😂</div>
+                    <div class="quality-title">Your Laugh</div>
+                    <p>Your laughter is the most beautiful sound. It's infectious and brings me so much joy.</p>
+                </div>
+                
+                <div class="quality-card" data-quality="presence">
+                    <div class="quality-icon">🌟</div>
+                    <div class="quality-title">Your Presence</div>
+                    <p>Just being near you makes everything better. Your energy calms and completes me.</p>
+                </div>
+                
+                <div class="quality-card" data-quality="heart">
+                    <div class="quality-icon">💖</div>
+                    <div class="quality-title">Your Heart</div>
+                    <p>You have the most beautiful, caring heart. Your compassion inspires me every day.</p>
+                </div>
+            </div>
+        </section>
+        
+        <section class="final-message">
+            <h2>You Complete Me 🌈</h2>
+            <div class="message">
+                <p>Jewel, you are my sunshine on cloudy days, my comfort in difficult times, and my happiness always. I am so grateful to have you in my life.</p>
+                <p>I promise to be more thoughtful with my words and to always treat you with the love and respect you deserve. You are perfect just the way you are, and I wouldn't change a single thing about you.</p>
+                <p>Please forgive me. I love you more than words can express.</p>
+            </div>
+            <div class="signature">
+                Forever yours,<br>
+                Nicholas
+            </div>
+        </section>
+        
+        <div class="footer">
+            <p>Made with <span class="heart">❤️</span> for Jewel</p>
+        </div>
+    </div>
+
+    <div class="music-controls">
+        <button class="music-btn" id="playMusic">🎵</button>
+        <button class="music-btn" id="pauseMusic">⏸️</button>
+        <button class="music-btn" id="fireworkBtn">🎆</button>
+    </div>
+
+    <div class="interactive-btn" id="interactiveBtn">
+        Click Me! ✨
+    </div>
+
+    <audio id="backgroundMusic" loop>
+        <source src="https://assets.mixkit.co/music/preview/mixkit-loving-you-1171.mp3" type="audio/mpeg">
+    </audio>
+
+    <audio id="heartSound">
+        <source src="https://assets.mixkit.co/sfx/preview/mixkit-cute-heart-beat-758.mp3" type="audio/mpeg">
+    </audio>
+
+    <audio id="sparkleSound">
+        <source src="https://assets.mixkit.co/sfx/preview/mixkit-magic-sparkle-sound-3091.mp3" type="audio/mpeg">
+    </audio>
+
+    <script>
+        // Create floating elements
+        function createElements() {
+            const container = document.getElementById('elements-container');
+            const elementCount = 25;
+            
+            for (let i = 0; i < elementCount; i++) {
+                const element = document.createElement('div');
+                element.classList.add('floating-element');
+                element.innerHTML = getRandomElement();
+                element.style.left = Math.random() * 100 + 'vw';
+                element.style.animationDuration = (Math.random() * 10 + 10) + 's';
+                element.style.animationDelay = Math.random() * 5 + 's';
+                element.style.fontSize = (Math.random() * 10 + 15) + 'px';
+                container.appendChild(element);
+            }
+        }
+        
+        // Get random element
+        function getRandomElement() {
+            const elements = ['💎', '✨', '🌟', '⭐', '🪐', '🌙', '❤️', '💖', '💗', '💓', '💞'];
+            return elements[Math.floor(Math.random() * elements.length)];
+        }
+        
+        // Animate love meter
+        function animateLoveMeter() {
+            const loveFill = document.getElementById('loveFill');
+            const loveText = document.getElementById('loveText');
+            const messages = [
+                "My love for you is infinite",
+                "You mean everything to me",
+                "I cherish every moment with you",
+                "You complete my world",
+                "My heart belongs to you",
+                "You are my forever"
+            ];
+            
+            let width = 0;
+            const interval = setInterval(() => {
+                if (width >= 100) {
+                    clearInterval(interval);
+                    // Change text periodically
+                    setInterval(() => {
+                        loveText.textContent = messages[Math.floor(Math.random() * messages.length)];
+                        loveText.style.transition = 'all 0.5s ease';
+                        loveText.style.opacity = 0;
+                        setTimeout(() => {
+                            loveText.style.opacity = 1;
+                        }, 500);
+                    }, 3000);
+                    return;
+                }
+                width++;
+                loveFill.style.width = width + '%';
+            }, 30);
+        }
+        
+        // Quality cards interaction with sound
+        function setupQualityCards() {
+            const qualityCards = document.querySelectorAll('.quality-card');
+            const heartSound = document.getElementById('heartSound');
+            
+            qualityCards.forEach(card => {
+                card.addEventListener('click', function() {
+                    const quality = this.getAttribute('data-quality');
+                    showQualityMessage(quality);
+                    
+                    // Play heart sound
+                    heartSound.currentTime = 0;
+                    heartSound.play();
+                    
+                    // Add animation with particles
+                    this.style.transform = 'translateY(-10px) scale(1.05)';
+                    this.style.boxShadow = '0 0 30px rgba(255, 105, 180, 0.5)';
+                    
+                    // Create particles
+                    createParticles(this);
+                    
+                    setTimeout(() => {
+                        this.style.transform = '';
+                        this.style.boxShadow = '';
+                    }, 500);
+                });
+            });
+        }
+        
+        // Create particles effect
+        function createParticles(element) {
+            const rect = element.getBoundingClientRect();
+            const centerX = rect.left + rect.width / 2;
+            const centerY = rect.top + rect.height / 2;
+            
+            for (let i = 0; i < 15; i++) {
+                const sparkle = document.createElement('div');
+                sparkle.classList.add('sparkle');
+                sparkle.style.left = centerX + 'px';
+                sparkle.style.top = centerY + 'px';
+                
+                const angle = Math.random() * Math.PI * 2;
+                const distance = Math.random() * 100 + 50;
+                const duration = Math.random() * 1000 + 500;
+                
+                sparkle.style.animation = `sparkleMove ${duration}ms ease-out forwards`;
+                sparkle.style.setProperty('--endX', centerX + Math.cos(angle) * distance + 'px');
+                sparkle.style.setProperty('--endY', centerY + Math.sin(angle) * distance + 'px');
+                
+                document.body.appendChild(sparkle);
+                
+                setTimeout(() => {
+                    if (sparkle.parentNode) {
+                        sparkle.parentNode.removeChild(sparkle);
+                    }
+                }, duration);
+            }
+        }
+        
+        // Add CSS for sparkle animation
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes sparkleMove {
+                to {
+                    transform: translate(calc(var(--endX) - var(--startX)), calc(var(--endY) - var(--startY)));
+                    opacity: 0;
+                }
+            }
+        `;
+        document.head.appendChild(style);
+        
+        // Show message for specific quality
+        function showQualityMessage(quality) {
+            const messages = {
+                scent: "Your scent is the most comforting thing in my world 🌸",
+                eyes: "Getting lost in your eyes is my favorite pastime ✨",
+                smile: "Your smile could light up the darkest room ☀️",
+                laugh: "Your laughter is my favorite melody 🎵",
+                presence: "Just being near you makes everything better 💫",
+                heart: "Your beautiful heart makes you who you are 💖"
+            };
+            
+            // Create a temporary message
+            const messageEl = document.createElement('div');
+            messageEl.textContent = messages[quality];
+            messageEl.style.position = 'fixed';
+            messageEl.style.top = '50%';
+            messageEl.style.left = '50%';
+            messageEl.style.transform = 'translate(-50%, -50%)';
+            messageEl.style.background = 'rgba(30, 30, 30, 0.9)';
+            messageEl.style.color = 'var(--light-pink)';
+            messageEl.style.padding = '15px 25px';
+            messageEl.style.borderRadius = '20px';
+            messageEl.style.boxShadow = '0 10px 25px rgba(0, 0, 0, 0.4)';
+            messageEl.style.border = '1px solid rgba(255, 105, 180, 0.3)';
+            messageEl.style.zIndex = '1000';
+            messageEl.style.fontWeight = '600';
+            messageEl.style.textAlign = 'center';
+            messageEl.style.opacity = '0';
+            messageEl.style.transition = 'all 0.3s ease';
+            
+            document.body.appendChild(messageEl);
+            
+            // Fade in
+            setTimeout(() => {
+                messageEl.style.opacity = '1';
+            }, 10);
+            
+            // Fade out and remove
+            setTimeout(() => {
+                messageEl.style.opacity = '0';
+                setTimeout(() => {
+                    document.body.removeChild(messageEl);
+                }, 300);
+            }, 2000);
+        }
+        
+        // Music controls
+        function setupMusicControls() {
+            const backgroundMusic = document.getElementById('backgroundMusic');
+            const playBtn = document.getElementById('playMusic');
+            const pauseBtn = document.getElementById('pauseMusic');
+            const fireworkBtn = document.getElementById('fireworkBtn');
+            
+            playBtn.addEventListener('click', function() {
+                backgroundMusic.play();
+                this.style.background = 'var(--pink)';
+                pauseBtn.style.background = 'rgba(30, 30, 30, 0.9)';
+            });
+            
+            pauseBtn.addEventListener('click', function() {
+                backgroundMusic.pause();
+                this.style.background = 'var(--pink)';
+                playBtn.style.background = 'rgba(30, 30, 30, 0.9)';
+            });
+            
+            fireworkBtn.addEventListener('click', function() {
+                createFirework();
+            });
+        }
+        
+        // Interactive button
+        function setupInteractiveButton() {
+            const interactiveBtn = document.getElementById('interactiveBtn');
+            const sparkleSound = document.getElementById('sparkleSound');
+            
+            interactiveBtn.addEventListener('click', function() {
+                // Play sparkle sound
+                sparkleSound.currentTime = 0;
+                sparkleSound.play();
+                
+                // Create multiple fireworks
+                for (let i = 0; i < 5; i++) {
+                    setTimeout(() => {
+                        createFirework();
+                    }, i * 200);
+                }
+                
+                // Change button text temporarily
+                const originalText = this.textContent;
+                this.textContent = "Amazing! ✨";
+                this.style.background = 'var(--pink)';
+                
+                setTimeout(() => {
+                    this.textContent = originalText;
+                    this.style.background = 'rgba(30, 30, 30, 0.9)';
+                }, 2000);
+            });
+        }
+        
+        // Create firework animation
+        function createFirework() {
+            const firework = document.createElement('div');
+            firework.classList.add('firework');
+            
+            const x = Math.random() * window.innerWidth;
+            const y = Math.random() * window.innerHeight;
+            
+            firework.style.left = x + 'px';
+            firework.style.top = y + 'px';
+            
+            document.body.appendChild(firework);
+            
+            // Create explosion particles
+            for (let i = 0; i < 30; i++) {
+                const particle = document.createElement('div');
+                particle.classList.add('sparkle');
+                particle.style.left = x + 'px';
+                particle.style.top = y + 'px';
+                particle.style.background = getRandomColor();
+                
+                const angle = Math.random() * Math.PI * 2;
+                const distance = Math.random() * 100 + 50;
+                const duration = Math.random() * 1000 + 500;
+                
+                particle.style.animation = `sparkleMove ${duration}ms ease-out forwards`;
+                particle.style.setProperty('--endX', x + Math.cos(angle) * distance + 'px');
+                particle.style.setProperty('--endY', y + Math.sin(angle) * distance + 'px');
+                
+                document.body.appendChild(particle);
+                
+                setTimeout(() => {
+                    if (particle.parentNode) {
+                        particle.parentNode.removeChild(particle);
+                    }
+                }, duration);
+            }
+            
+            setTimeout(() => {
+                if (firework.parentNode) {
+                    firework.parentNode.removeChild(firework);
+                }
+            }, 1000);
+        }
+        
+        // Get random color for fireworks
+        function getRandomColor() {
+            const colors = ['#ff69b4', '#9370db', '#ffb6c1', '#c0c0c0', '#ffffff'];
+            return colors[Math.floor(Math.random() * colors.length)];
+        }
+        
+        // Click anywhere to create hearts
+        function setupClickHearts() {
+            const heartSound = document.getElementById('heartSound');
+            
+            document.addEventListener('click', function(e) {
+                if (e.target.classList.contains('music-btn') || 
+                    e.target.id === 'interactiveBtn' || 
+                    e.target.closest('.quality-card')) {
+                    return;
+                }
+                
+                // Play heart sound
+                heartSound.currentTime = 0;
+                heartSound.play();
+                
+                // Create heart at click position
+                createClickHeart(e.clientX, e.clientY);
+            });
+        }
+        
+        // Create heart at click position
+        function createClickHeart(x, y) {
+            const heart = document.createElement('div');
+            heart.innerHTML = '💖';
+            heart.style.position = 'fixed';
+            heart.style.left = (x - 15) + 'px';
+            heart.style.top = (y - 15) + 'px';
+            heart.style.fontSize = '30px';
+            heart.style.zIndex = '100';
+            heart.style.pointerEvents = 'none';
+            heart.style.animation = 'heartbeat 1s ease-in-out, float 2s ease-in-out forwards';
+            
+            document.body.appendChild(heart);
+            
+            // Remove after animation
+            setTimeout(() => {
+                document.body.removeChild(heart);
+            }, 2000);
+        }
+        
+        // Typewriter effect for header
+        function typeWriterEffect() {
+            const headerText = document.querySelector('.subtitle');
+            const originalText = headerText.textContent;
+            headerText.textContent = '';
+            let i = 0;
+            
+            function type() {
+                if (i < originalText.length) {
+                    headerText.textContent += originalText.charAt(i);
+                    i++;
+                    setTimeout(type, 100);
+                }
+            }
+            
+            setTimeout(type, 1000);
+        }
+        
+        // Initialize everything when page loads
+        document.addEventListener('DOMContentLoaded', function() {
+            createElements();
+            animateLoveMeter();
+            setupQualityCards();
+            setupMusicControls();
+            setupInteractiveButton();
+            setupClickHearts();
+            typeWriterEffect();
+            
+            // Add a welcome message in console
+            console.log(`%cFor My Jewel 💎`, 'font-size: 24px; color: #ff69b4; font-weight: bold;');
+            console.log(`%cJewel, every line of code here is written with love for you. - Nicholas`, 'font-size: 16px; color: #f5f5f5;');
+        });
+    </script>
+</body>
+</html>
