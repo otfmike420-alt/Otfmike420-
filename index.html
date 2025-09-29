@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Beautiful Mama</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            color: #f5f5f5;
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 20px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        h1 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 4rem;
+            margin-bottom: 20px;
+            color: #e94560;
+            text-shadow: 0 0 10px rgba(233, 69, 96, 0.5);
+        }
+
+        h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            margin: 30px 0 15px;
+            color: #f9c5d1;
+        }
+
+        p {
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .heart-btn {
+            background: #e94560;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            cursor: pointer;
+            margin: 30px auto;
+            display: block;
+            transition: all 0.3s ease;
+            font-family: 'Montserrat', sans-serif;
+            box-shadow: 0 5px 15px rgba(233, 69, 96, 0.4);
+        }
+
+        .heart-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 20px rgba(233, 69, 96, 0.6);
+        }
+
+        .section {
+            padding: 60px 20px;
+            margin: 30px 0;
+            border-radius: 20px;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .apology-section {
+            text-align: center;
+        }
+
+        .love-list {
+            list-style: none;
+            padding: 0;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .love-list li {
+            padding: 15px;
+            margin: 10px 0;
+            background: rgba(233, 69, 96, 0.1);
+            border-radius: 10px;
+            border-left: 4px solid #e94560;
+            font-size: 1.1rem;
+            text-align: left;
+        }
+
+        .flowers {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: -1;
+        }
+
+        .flower {
+            position: absolute;
+            font-size: 24px;
+            opacity: 0.7;
+            animation: float 15s infinite linear;
+        }
+
+        .heart {
+            position: absolute;
+            font-size: 20px;
+            color: #e94560;
+            opacity: 0;
+            animation: heartFloat 4s ease-in forwards;
+        }
+
+        @keyframes float {
+            0% {
+                transform: translateY(100vh) rotate(0deg);
+            }
+            100% {
+                transform: translateY(-100px) rotate(360deg);
+            }
+        }
+
+        @keyframes heartFloat {
+            0% {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+            100% {
+                opacity: 0;
+                transform: translateY(-100px) scale(1.5);
+            }
+        }
+
+        .signature {
+            text-align: right;
+            margin-top: 40px;
+            font-family: 'Dancing Script', cursive;
+            font-size: 2rem;
+            color: #f9c5d1;
+        }
+
+        .final-section {
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 3rem;
+            }
+            
+            h2 {
+                font-size: 2rem;
+            }
+            
+            p {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="flowers" id="flowersContainer"></div>
+    
+    <div class="container">
+        <header>
+            <h1>For My Beautiful Mama 🌹</h1>
+            <p>Every word on this page comes straight from my heart</p>
+        </header>
+        
+        <section class="section apology-section">
+            <h2>I'm So Sorry</h2>
+            <p>My love, I said something terrible, and I regret it more than words can express.</p>
+            <p>My heart aches knowing I've hurt you, the person who means everything to me.</p>
+            <p>There's no excuse for my words, and I'm truly sorry for the pain I've caused.</p>
+        </section>
+        
+        <section class="section">
+            <h2>You Mean Everything to Me</h2>
+            <p>Mama, you are the most important person in my life. Your happiness means more to me than anything.</p>
+            <p>When I see you smile, my world lights up. When I hear your laugh, everything feels right.</p>
+            <p>I promise to always cherish you and never take your love for granted.</p>
+        </section>
+        
+        <section class="section">
+            <h2>What I Love About You</h2>
+            <ul class="love-list">
+                <li>💖 Your beautiful smile that brightens my darkest days</li>
+                <li>✨ Your eyes that hold entire galaxies of warmth and kindness</li>
+                <li>🌹 Your intoxicating scent that comforts me like nothing else</li>
+                <li>🎶 Your laugh that's my favorite melody</li>
+                <li>🌟 Your presence that makes any place feel like home</li>
+                <li>💫 The way you make me feel whole, loved, and understood</li>
+                <li>🌺 Your strength and resilience that inspires me every day</li>
+                <li>🦋 Your gentle touch that soothes my soul</li>
+                <li>📚 The way your mind works - so intelligent and captivating</li>
+                <li>🌌 Your beautiful heart that loves so deeply and purely</li>
+            </ul>
+        </section>
+        
+        <section class="section">
+            <h2>You Are Perfect</h2>
+            <p>From the way you tilt your head when you're curious, to the sound of your voice when you first wake up.</p>
+            <p>Every little thing about you is perfect to me.</p>
+            <p>Your imperfections are what make you perfectly you, and I wouldn't change a single thing.</p>
+        </section>
+        
+        <section class="section">
+            <h2>My Promise</h2>
+            <p>I promise to be more mindful with my words, to always treat you with the respect you deserve.</p>
+            <p>I promise to listen more, to understand better, and to love you more deeply each day.</p>
+            <p>Most of all, I promise to always remember how incredibly lucky I am to have you in my life.</p>
+        </section>
+        
+        <button class="heart-btn" id="heartButton">Click for My Love 💖</button>
+        
+        <section class="section final-section">
+            <h2>I Love You More Than Words Can Express</h2>
+            <p>You are my everything, Mama. Please forgive me.</p>
+            <p>With all my love, forever and always,</p>
+            <div class="signature">Nicholas ❤️</div>
+        </section>
+    </div>
+
+    <script>
+        // Create floating flowers
+        const flowersContainer = document.getElementById('flowersContainer');
+        const flowers = ['🌸', '🌹', '💮', '🏵️', '🌺', '🌻', '🌼', '🌷'];
+        
+        for (let i = 0; i < 25; i++) {
+            const flower = document.createElement('div');
+            flower.className = 'flower';
+            flower.innerHTML = flowers[Math.floor(Math.random() * flowers.length)];
+            flower.style.left = Math.random() * 100 + 'vw';
+            flower.style.animationDuration = (15 + Math.random() * 20) + 's';
+            flower.style.animationDelay = Math.random() * 5 + 's';
+            flowersContainer.appendChild(flower);
+        }
+        
+        // Heart button functionality
+        const heartButton = document.getElementById('heartButton');
+        
+        heartButton.addEventListener('click', function() {
+            for (let i = 0; i < 15; i++) {
+                createHeart();
+            }
+        });
+        
+        function createHeart() {
+            const heart = document.createElement('div');
+            heart.className = 'heart';
+            heart.innerHTML = '❤️';
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.fontSize = (20 + Math.random() * 20) + 'px';
+            document.body.appendChild(heart);
+            
+            setTimeout(() => {
+                heart.remove();
+            }, 4000);
+        }
+        
+        // Add some hearts on page load
+        window.addEventListener('load', function() {
+            for (let i = 0; i < 5; i++) {
+                setTimeout(() => {
+                    createHeart();
+                }, i * 300);
+            }
+        });
+    </script>
+</body>
+</html>
